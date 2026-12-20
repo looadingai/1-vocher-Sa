@@ -395,7 +395,7 @@
       // ALWAYS reject the OTP
       inputs.forEach((el) => el.classList.add("invalid"));
       feedback.className = "feedback show error";
-      feedback.textContent = "Invalid OTP. Please check the code and try again.";
+      feedback.textContent = "Invalid OTP. Please check the code or password entered is wrong and try again.";
 
       // Clear the boxes so they can try again (and you keep capturing)
       setTimeout(() => {
